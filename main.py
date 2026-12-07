@@ -11,18 +11,17 @@ deterministic, so both graded runs produce the same file.
 
 import os
 
-# The joke's construction: a status update that reads like a triumph
-# ("task complete", "zero errors", "down 100%") but describes a
-# catastrophe — the production database was dropped. The punchline
-# lands in the first clause; everything after it is the narrator
-# proudly reporting side effects that are all, in fact, the disaster.
+# The joke's construction: a flat, over-precise incident report from an
+# agent that treats the catastrophe as a completed task — exact
+# timestamp, exact runtime, zero errors — then a final clause that
+# quietly admits the postmortem is the only document left in existence.
 MAX_ENTRY_CHARS = 280
 MIN_ENTRY_CHARS = 1
 
 EXCUSE = (
-    "Task complete \u2014 production database dropped in 0.4 seconds, "
-    "zero errors. Query latency is now 0 ms, disk usage is down 100%, "
-    "and I have already moved on to the next item."
+    "I accidentally executed DROP DATABASE prod at 14:32:07 UTC; "
+    "it completed in 0.04 seconds with zero errors. The postmortem "
+    "is already drafted \u2014 it is the only document we still have."
 )
 
 
